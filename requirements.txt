@@ -1,0 +1,9 @@
+aiohttp
+yt-dlp==2023.4.12.0
+requests
+schedule
+python-dotenv
+pyTelegramBotAPI==4.12.0
+python bot.py
+
+
